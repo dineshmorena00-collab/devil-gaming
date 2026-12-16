@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dineshmorena00-collab.github.io/devil-gaming/sitemap.xml
